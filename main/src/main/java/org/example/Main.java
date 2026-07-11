@@ -7,8 +7,8 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner console = new Scanner(System.in);
-        String name = console.nextLine();
-        int length = name.length();
-        System.out.println("name = " + length);
+        int name = console.nextInt();
+        //int length = name.length();
+        System.out.println("name = " + name);
     }
 }
