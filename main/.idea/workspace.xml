@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d4090a4f-3cf8-4b53-9989-2ced5b986782" name="Changes" comment="ignor .idea">
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+    <list default="true" id="d4090a4f-3cf8-4b53-9989-2ced5b986782" name="Changes" comment="lern length">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
     </list>
@@ -25,12 +24,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;GadzhievHub&quot;
-  }
-}</component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {}
+}]]></component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;git@github.com:GadzhievHub/Sandbox.git&quot;,
@@ -43,61 +39,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.1352101343308232E-106" />
-      <entry key="MS500" value="7.367763339475248E-22" />
-      <entry key="S2" value="7.185513561015446E-6" />
-      <entry key="S5" value="0.017945233893489832" />
-      <entry key="S10" value="0.32535564595915545" />
-      <entry key="S30" value="2.8097345653899914" />
-      <entry key="S60" value="5.1007142517455755" />
-      <entry key="M2" value="7.443924882976984" />
-      <entry key="M5" value="10.472198608701763" />
-      <entry key="M10" value="12.279147205957367" />
-      <entry key="M15" value="13.055655234516651" />
-      <entry key="M30" value="13.952856646172311" />
-      <entry key="H1" value="14.455537948355468" />
-      <entry key="H2" value="14.722245176447313" />
-      <entry key="H4" value="14.859701705789739" />
-      <entry key="D1" value="14.976416104394012" />
-      <entry key="W1" value="14.996625906922949" />
+      <entry key="MS100" value="1.193723138175174E-91" />
+      <entry key="MS500" value="7.16323667881604E-19" />
+      <entry key="S2" value="4.568155106524064E-5" />
+      <entry key="S5" value="0.03292490175758914" />
+      <entry key="S10" value="0.36843468361812437" />
+      <entry key="S30" value="2.6645060053375715" />
+      <entry key="S60" value="4.908934795884459" />
+      <entry key="M2" value="7.1388333244869315" />
+      <entry key="M5" value="9.495418032714728" />
+      <entry key="M10" value="10.787463043403745" />
+      <entry key="M15" value="11.902617779800709" />
+      <entry key="M30" value="15.834488263811084" />
+      <entry key="H1" value="21.498895508382574" />
+      <entry key="H2" value="26.516021303516425" />
+      <entry key="H4" value="29.883633946025867" />
+      <entry key="D1" value="33.255164172903314" />
+      <entry key="W1" value="33.892057861018046" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000002792757" />
-      <entry key="S2" value="1.0112934017968984" />
-      <entry key="S5" value="1.2502956763040474" />
-      <entry key="S10" value="1.7066186314019363" />
-      <entry key="S30" value="2.413484481895413" />
-      <entry key="S60" value="2.6812992314197612" />
-      <entry key="M2" value="2.83372256116944" />
-      <entry key="M5" value="2.931748209223987" />
-      <entry key="M10" value="2.9655771822581283" />
-      <entry key="M15" value="2.9769849598258635" />
-      <entry key="M30" value="2.9884591034047405" />
-      <entry key="H1" value="2.994221183299288" />
-      <entry key="H2" value="2.997108496506627" />
-      <entry key="H4" value="2.998553724086793" />
-      <entry key="D1" value="2.9997588811812195" />
-      <entry key="W1" value="2.999965552670367" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000002593286" />
+      <entry key="S5" value="1.0001463996779059" />
+      <entry key="S10" value="1.0120995734596638" />
+      <entry key="S30" value="1.2295743448076148" />
+      <entry key="S60" value="1.4791391706045487" />
+      <entry key="M2" value="1.6921987942611925" />
+      <entry key="M5" value="1.8633729039039713" />
+      <entry key="M10" value="1.9542153615585651" />
+      <entry key="M15" value="2.0759357531585168" />
+      <entry key="M30" value="2.585204211562365" />
+      <entry key="H1" value="3.339955149737386" />
+      <entry key="H2" value="4.007944766392064" />
+      <entry key="H4" value="4.455021885339777" />
+      <entry key="D1" value="4.901509591445334" />
+      <entry key="W1" value="4.985729950807114" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.651552724823912E-4" />
-      <entry key="MS500" value="0.21553588739768065" />
-      <entry key="S2" value="0.6901775071715782" />
-      <entry key="S5" value="1.1007766674066717" />
-      <entry key="S10" value="1.9093179599322685" />
-      <entry key="S30" value="5.123232761722707" />
-      <entry key="S60" value="7.707852456187853" />
-      <entry key="M2" value="10.231056202380373" />
-      <entry key="M5" value="13.381203505336536" />
-      <entry key="M10" value="15.231747189934097" />
-      <entry key="M15" value="16.023428913818446" />
-      <entry key="M30" value="16.93634663073983" />
-      <entry key="H1" value="17.447163366522997" />
-      <entry key="H2" value="17.718024940128252" />
-      <entry key="H4" value="17.85758293309194" />
-      <entry key="D1" value="17.97606173625337" />
-      <entry key="W1" value="17.996575252051446" />
+      <entry key="MS100" value="4.480398735077254E-33" />
+      <entry key="MS500" value="3.390496756051857E-7" />
+      <entry key="S2" value="0.024168046045617956" />
+      <entry key="S5" value="0.25504225978359807" />
+      <entry key="S10" value="0.8254329907202865" />
+      <entry key="S30" value="3.5560094925595274" />
+      <entry key="S60" value="6.147199774658368" />
+      <entry key="M2" value="8.673333935904418" />
+      <entry key="M5" value="11.279388381712009" />
+      <entry key="M10" value="12.697904476298511" />
+      <entry key="M15" value="13.948044019534684" />
+      <entry key="M30" value="18.403062901790964" />
+      <entry key="H1" value="24.829720816725867" />
+      <entry key="H2" value="30.519054965965562" />
+      <entry key="H4" value="34.336085288471956" />
+      <entry key="D1" value="38.15622621891991" />
+      <entry key="W1" value="38.87772336130451" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -149,7 +145,7 @@
       <option name="presentableId" value="Default" />
       <updated>1783590533638</updated>
       <workItem from="1783590535264" duration="1034000" />
-      <workItem from="1783781254755" duration="151000" />
+      <workItem from="1783781254755" duration="1202000" />
     </task>
     <task id="LOCAL-00001" summary="add java project">
       <option name="closed" value="true" />
@@ -167,7 +163,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783591371303</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="lern length">
+      <option name="closed" value="true" />
+      <created>1783781527944</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1783781527945</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -176,7 +180,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add java project" />
     <MESSAGE value="ignor .idea" />
-    <option name="LAST_COMMIT_MESSAGE" value="ignor .idea" />
+    <MESSAGE value="lern length" />
+    <option name="LAST_COMMIT_MESSAGE" value="lern length" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
