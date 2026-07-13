@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d4090a4f-3cf8-4b53-9989-2ced5b986782" name="Changes" comment="lern Scanner and System.in">
+    <list default="true" id="d4090a4f-3cf8-4b53-9989-2ced5b986782" name="Changes" comment="sum a,b nextInt">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,9 +23,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {}
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {}
+}</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;git@github.com:GadzhievHub/Sandbox.git&quot;,
@@ -39,61 +38,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.000039631149954" />
-      <entry key="S5" value="1.0190381987592494" />
-      <entry key="S10" value="1.1873095582890145" />
-      <entry key="S30" value="2.110337173908913" />
-      <entry key="S60" value="2.9530283164184894" />
-      <entry key="M2" value="4.783334865026644" />
-      <entry key="M5" value="10.533330046704343" />
-      <entry key="M10" value="15.789562845331494" />
-      <entry key="M15" value="18.7857390306635" />
-      <entry key="M30" value="24.841938228800736" />
-      <entry key="H1" value="31.907618139344812" />
-      <entry key="H2" value="37.961357096549094" />
-      <entry key="H4" value="42.01939526368999" />
-      <entry key="D1" value="46.09659264896687" />
-      <entry key="W1" value="46.869011991232455" />
+      <entry key="MS100" value="1.3851400854868282E-83" />
+      <entry key="MS500" value="2.7533783598365928E-17" />
+      <entry key="S2" value="1.1756975963832562E-4" />
+      <entry key="S5" value="0.0541926064528207" />
+      <entry key="S10" value="0.45221416462117203" />
+      <entry key="S30" value="1.9537929839747" />
+      <entry key="S60" value="2.952454631756255" />
+      <entry key="M2" value="3.75578592868584" />
+      <entry key="M5" value="4.434257761338937" />
+      <entry key="M10" value="5.170689764156711" />
+      <entry key="M15" value="6.898546881129856" />
+      <entry key="M30" value="14.992809614201613" />
+      <entry key="H1" value="28.929655927271035" />
+      <entry key="H2" value="43.4388478414791" />
+      <entry key="H4" value="54.353351973936554" />
+      <entry key="D1" value="66.24259089893141" />
+      <entry key="W1" value="68.59744985735311" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="9.89560553465776E-295" />
-      <entry key="S2" value="3.1539920464689788E-74" />
-      <entry key="S5" value="3.977478249301015E-30" />
-      <entry key="S10" value="2.0183448022294253E-15" />
-      <entry key="S30" value="1.5476716686703743E-5" />
-      <entry key="S60" value="0.005247724875110612" />
-      <entry key="M2" value="0.10079346868160306" />
-      <entry key="M5" value="0.6029651059245662" />
-      <entry key="M10" value="1.1116514141922766" />
-      <entry key="M15" value="1.4252073169334012" />
-      <entry key="M30" value="2.142036772318282" />
-      <entry key="H1" value="3.040231599313875" />
-      <entry key="H2" value="3.8238843126361295" />
-      <entry key="H4" value="4.351523670717474" />
-      <entry key="D1" value="4.882344740745177" />
-      <entry key="W1" value="4.982940394057863" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.000000002159958" />
+      <entry key="M5" value="1.0006178916270327" />
+      <entry key="M10" value="1.0466458348463457" />
+      <entry key="M15" value="1.206426981261018" />
+      <entry key="M30" value="2.0094554093656933" />
+      <entry key="H1" value="3.4806881771751765" />
+      <entry key="H2" value="5.081970126429079" />
+      <entry key="H4" value="6.316173447963865" />
+      <entry key="D1" value="7.680999636120445" />
+      <entry key="W1" value="7.953377734379951" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.024348893114390615" />
-      <entry key="MS500" value="0.4756591381658996" />
-      <entry key="S2" value="0.8304923650336156" />
-      <entry key="S5" value="0.9431575914577877" />
-      <entry key="S10" value="1.1235283227915667" />
-      <entry key="S30" value="2.0289494997119766" />
-      <entry key="S60" value="2.889962424686478" />
-      <entry key="M2" value="4.827216118828363" />
-      <entry key="M5" value="11.084655446366646" />
-      <entry key="M10" value="16.861446931326736" />
-      <entry key="M15" value="20.179581289712246" />
-      <entry key="M30" value="26.964706049524377" />
-      <entry key="H1" value="34.93671853315399" />
-      <entry key="H2" value="41.77912587022622" />
-      <entry key="H4" value="46.367688118803656" />
-      <entry key="D1" value="50.97837089229195" />
-      <entry key="W1" value="51.851870710369205" />
+      <entry key="MS100" value="0.07856333590761427" />
+      <entry key="MS500" value="0.6012346244490888" />
+      <entry key="S2" value="0.8806138371274601" />
+      <entry key="S5" value="0.9869116793891674" />
+      <entry key="S10" value="1.334895995553876" />
+      <entry key="S30" value="2.7847413272054373" />
+      <entry key="S60" value="3.8243514222172084" />
+      <entry key="M2" value="4.676115282113814" />
+      <entry key="M5" value="5.398347036311813" />
+      <entry key="M10" value="6.197454444535631" />
+      <entry key="M15" value="8.08965198434533" />
+      <entry key="M30" value="16.989889066559208" />
+      <entry key="H1" value="32.40036959354905" />
+      <entry key="H2" value="48.51400548911664" />
+      <entry key="H4" value="60.665467459896426" />
+      <entry key="D1" value="73.92280012999336" />
+      <entry key="W1" value="76.55071151182659" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -105,30 +104,50 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.main [:org.example.Main.main()].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "/home/g/Sandbox/main/src/main/java/org/example/Main.java",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.main [:org.example.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/g/Sandbox/main/src/main/java/org/example/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.Main" />
+      <module name="main.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -145,7 +164,7 @@
       <option name="presentableId" value="Default" />
       <updated>1783590533638</updated>
       <workItem from="1783590535264" duration="1034000" />
-      <workItem from="1783781254755" duration="1679000" />
+      <workItem from="1783781254755" duration="3436000" />
     </task>
     <task id="LOCAL-00001" summary="add java project">
       <option name="closed" value="true" />
@@ -179,7 +198,23 @@
       <option name="project" value="LOCAL" />
       <updated>1783785622050</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="run nextInt">
+      <option name="closed" value="true" />
+      <created>1783786061414</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783786061414</updated>
+    </task>
+    <task id="LOCAL-00006" summary="sum a,b nextInt">
+      <option name="closed" value="true" />
+      <created>1783786267196</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783786267196</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -190,7 +225,9 @@
     <MESSAGE value="ignor .idea" />
     <MESSAGE value="lern length" />
     <MESSAGE value="lern Scanner and System.in" />
-    <option name="LAST_COMMIT_MESSAGE" value="lern Scanner and System.in" />
+    <MESSAGE value="run nextInt" />
+    <MESSAGE value="sum a,b nextInt" />
+    <option name="LAST_COMMIT_MESSAGE" value="sum a,b nextInt" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
